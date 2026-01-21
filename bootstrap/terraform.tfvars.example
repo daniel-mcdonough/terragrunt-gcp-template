@@ -1,0 +1,7 @@
+project_id            = "my-terraform-state"
+random_project_suffix = true   # Appends 5 random chars for uniqueness
+project_name          = "Terraform State"
+org_id                = "123456789012"
+billing_account       = "012345-678901-ABCDEF"
+region                = "US"
+# bucket_name         = "custom-bucket-name"  # Optional, defaults to terraform-state-{project_id}

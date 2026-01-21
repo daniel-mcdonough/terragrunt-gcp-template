@@ -1,0 +1,12 @@
+# Example terraform.tfvars file
+# Copy this to terraform.tfvars and update with your values
+
+# Organization and billing settings (required for project creation)
+org_id          = "123456789012"         # Your GCP organization ID
+billing_account = "012345-678901-234567" # Your billing account ID
+
+# Project settings
+project_prefix = "mycompany"  # Prefix for project names and IDs
+
+# Optional: Override default region
+# region = "us-west1"
